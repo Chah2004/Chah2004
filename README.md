@@ -1,4 +1,4 @@
-👋 Hey, I'm Chahat Bawa
+#👋 Hey, I'm Chahat Bawa
 
 ### 💻 Full-Stack Developer | Python & Django | AI & Generative AI Enthusiast
 
@@ -12,7 +12,7 @@ I'm an **MCA graduate who loves turning ideas into code and code into useful app
 
 ---
 
-🚀 About Me
+## 🚀 About Me
 
 * 💻 Develop complete **web applications** from frontend to backend
 * 🐍 Build backend logic and services with **Python & Django**
@@ -76,7 +76,7 @@ I'm an **MCA graduate who loves turning ideas into code and code into useful app
 
 ---
 
-# 💼 Experience
+## 💼 Experience
 
 ### 👨‍💻 Full Stack Web Developer Intern — Techplement
 
@@ -92,7 +92,7 @@ Completed industrial training focused on **Web Development with Django**.
 
 ---
 
-# 🏆 Achievements
+## 🏆 Achievements
 
 🥇 **1st Rank** in the university merit list for **two consecutive years**
 
@@ -102,7 +102,7 @@ Completed industrial training focused on **Web Development with Django**.
 
 ---
 
-# 🎓 Education
+## 🎓 Education
 
 🎓 **Master of Computer Applications (MCA)**
 Guru Nanak Dev University, Amritsar
@@ -114,7 +114,7 @@ BBK DAV College for Women, Amritsar
 
 ---
 
-# 📜 Certifications & Learning
+## 📜 Certifications & Learning
 
 Some of my recent learning and certifications include:
 
@@ -130,7 +130,7 @@ Some of my recent learning and certifications include:
 
 ---
 
-# 🤝 Let's Connect
+## 🤝 Let's Connect
 
 I'm always open to discussing **software development, interesting projects, AI, web technologies and collaboration opportunities.**
 
