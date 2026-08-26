@@ -1,4 +1,4 @@
-#👋 Hey, I'm Chahat Bawa
+# 👋 Hey, I'm Chahat Bawa
 
 ### 💻 Full-Stack Developer | Python & Django | AI & Generative AI Enthusiast
 
