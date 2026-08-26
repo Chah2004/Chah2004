@@ -1,18 +1,163 @@
-# 💫 About Me:
-🔭 Currently working on Full-stack web applications using Python, Django, and modern web technologies.<br><br>👯 Looking to collaborate on Web development and API-driven projects.<br><br>🤝 Looking for help with Backend optimization, deployment, and best coding practices.<br><br>🌱 Currently learning Advanced Django, REST APIs, NLP, AI and Generative AI.<br><br>💬 Ask me about Python, Django, web development, and databases.<br><br>⚡ Fun fact: I enjoy turning ideas into complete, functional web apps 🚀
+👋 Hey, I'm Chahat Bawa
 
+### 💻 Full-Stack Developer | Python & Django | AI & Generative AI Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chahatbawa23) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chahat-bawa-585801225) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chahatbawa23@gmail.com) 
+I'm an **MCA graduate who loves turning ideas into code and code into useful applications**. My primary interests include **Python, Django, full-stack web development, AI, NLP, and Generative AI**. I enjoy experimenting with new technologies, building projects, and continuously challenging myself to become a better developer.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Chah2004&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Chah2004&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Chah2004&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🎓 **MCA** — Guru Nanak Dev University, Amritsar
+💡 Exploring **Full-Stack Development, AI, Generative AI, NLP & Agentic AI**
+🚀 Building **real-world, user-focused applications**
+🧩 Passionate about **problem-solving and learning through hands-on projects**
+📍 **Amritsar, Punjab, India**
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Chah2004&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+🚀 About Me
+
+* 💻 Develop complete **web applications** from frontend to backend
+* 🐍 Build backend logic and services with **Python & Django**
+* 🎨 Create responsive interfaces using **HTML, CSS, JavaScript & Bootstrap**
+* ⚛️ Learn and build with **React.js and modern frontend concepts**
+* 🤖 Explore the world of **AI, NLP and Generative AI**
+* 🔌 Work with **APIs, external services and application integrations**
+* 🗃️ Develop data-driven applications with **MySQL & SQLite**
+* 🧩 Enjoy tackling **DSA problems and programming challenges**
+
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+
+### 🌐 Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+
+### 🗄️ Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge\&logo=sqlite\&logoColor=white)
+
+### 🤖 AI & Data
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-Fundamentals-FF6F00?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge)
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=matplotlib\&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)
+
+### 🔧 Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=Canva\&logoColor=white)
+
+---
+
+# 💼 Experience
+
+### 👨‍💻 Full Stack Web Developer Intern — Techplement
+
+**June 2024 – July 2024**
+
+Worked on web development projects while gaining practical experience in full-stack development.
+
+### 🌐 Industrial Training — CACMS Institute
+
+**January 2024 – March 2024**
+
+Completed industrial training focused on **Web Development with Django**.
+
+---
+
+# 🏆 Achievements
+
+🥇 **1st Rank** in the university merit list for **two consecutive years**
+
+🏅 Secured top positions in **DSA competitions** at the departmental level
+
+🏆 **Winner — Code and Switch** coding competition at the university Tech Fest
+
+---
+
+# 🎓 Education
+
+🎓 **Master of Computer Applications (MCA)**
+Guru Nanak Dev University, Amritsar
+**2024 – 2026**
+
+🎓 **B.Voc in Software Development**
+BBK DAV College for Women, Amritsar
+**2021 – 2024**
+
+---
+
+# 📜 Certifications & Learning
+
+Some of my recent learning and certifications include:
+
+* 🤖 IBM — Getting Started with Generative AI
+* 🤖 IBM — Introduction to Intelligent Virtual Agents with watsonx Assistant
+* 🤖 IBM — Make Agentic AI Work for You
+* 🤖 AICTE / IBM SkillsBuild — AI Automation & Intelligent Solutions Internship
+* 🧠 AICTE ATAL Academy — Artificial Intelligence: Concept, Application and Challenges
+* ⚛️ Scaler — React JS
+* 🐍 CACMS — Web Development in Django
+* 🤖 CSRBOX — Micro-Internship on Generative AI
+* 🌐 MindLuster — Bootstrap 5
+
+---
+
+# 🤝 Let's Connect
+
+I'm always open to discussing **software development, interesting projects, AI, web technologies and collaboration opportunities.**
+
+📧 **Email:** [chahatbawa23@gmail.com](mailto:chahatbawa23@gmail.com)
+
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/chahat-bawa-585801225/)
+
+🐙 **GitHub:** [@Chah2004](https://github.com/Chah2004)
+
+📸 **Instagram:** [@chahatbawa23](https://instagram.com/chahatbawa23)
+
+---
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Chah2004&rank_icon=github&show_icons=true&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=Chah2004&rank_icon=github&show_icons=true&include_all_commits=true)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Chah2004&layout=donut&langs_count=6)](https://github-stats-extended.vercel.app/api/top-langs?username=Chah2004&layout=donut&langs_count=6)
+
+---
+
+### 💡 "Build something useful. Keep learning. Keep improving."
+
+⭐ If you find my projects interesting, consider giving them a star!
+
+![Profile Views](https://komarev.com/ghpvc/?username=Chah2004\&label=Profile%20Views\&color=0e75b6\&style=flat)
+
+<!--
+Thanks for visiting my profile!
+-->
+
+  
